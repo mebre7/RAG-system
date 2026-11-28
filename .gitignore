@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated vector index (rebuild locally from the source PDF)
+vectorstore_db/
+
+# Local-only source document; do not redistribute a copyrighted book PDF
+documents/*.pdf
+
+# Notebook/editor/OS files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
