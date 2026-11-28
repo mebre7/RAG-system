@@ -1,0 +1,14 @@
+python-dotenv
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+langgraph
+pypdf
+pydantic
+firecrawl-py
+fastapi
+uvicorn[standard]
+sentence-transformers
+faiss-cpu
