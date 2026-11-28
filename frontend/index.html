@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7f4" />
+    <title>Fieldnotes — Book Q&A</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Fieldnotes home"><span class="brand-mark">f</span><span>fieldnotes</span></a>
+        <div class="library-label">YOUR LIBRARY</div>
+        <button class="book-card" type="button" aria-label="Selected book: Hands-On Machine Learning">
+          <span class="book-cover"><span>HANDS-ON<br />MACHINE<br />LEARNING</span><i>3<sup>rd</sup> ed.</i></span>
+          <span class="book-info"><strong>Hands-On Machine Learning</strong><small>Aurélien Géron · 2019</small><em><b></b> Ready to chat</em></span>
+        </button>
+        <div class="sidebar-note"><span class="sparkle">✳</span><p>Ask a question and get an answer grounded in your book, with passages to explore.</p></div>
+        <div class="sidebar-footer"><span class="avatar">R</span><span><strong>Reader</strong><small>Personal workspace</small></span><span class="dots">•••</span></div>
+      </aside>
+
+      <section class="main-panel">
+        <header class="topbar"><div><span class="crumb">LIBRARY</span><span class="slash">/</span><span>Hands-On Machine Learning</span></div><span class="local-status"><i></i> Local workspace</span></header>
+        <div class="chat-wrap">
+          <div class="intro" id="intro">
+            <div class="eyebrow"><span></span> YOUR READING COMPANION</div>
+            <h1>Good questions<br />make <em>good notes.</em></h1>
+            <p>Explore the ideas in <i>Hands-On Machine Learning</i>.<br />Ask naturally; answers are drawn from the text.</p>
+            <div class="suggestions-label">A FEW PLACES TO START</div>
+            <div class="suggestions">
+              <button type="button" data-question="Explain the difference between supervised and unsupervised learning."><span>↗</span> Supervised vs. unsupervised learning</button>
+              <button type="button" data-question="What is the purpose of a validation set?"><span>↗</span> Why use a validation set?</button>
+              <button type="button" data-question="How does gradient descent work?"><span>↗</span> How does gradient descent work?</button>
+            </div>
+          </div>
+          <div class="conversation" id="conversation" aria-live="polite"></div>
+          <form class="composer" id="chat-form">
+            <label class="sr-only" for="question">Ask about the book</label>
+            <textarea id="question" rows="1" maxlength="2000" placeholder="Ask anything about this book…" required></textarea>
+            <div class="composer-bottom"><span><kbd>↵</kbd> to ask <span class="separator">·</span> Answers grounded in the book</span><button class="send-button" type="submit" aria-label="Send question"><span>Ask</span><b>↑</b></button></div>
+          </form>
+          <div class="footnote">AI can make mistakes. Check the cited passages in your book.</div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>
