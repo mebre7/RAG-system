@@ -1,7 +1,7 @@
 # Simple RAG: book Q&A
 
 A small browser UI backed by a FastAPI service. It answers questions about the sample *Hands-On Machine Learning* PDF using the LangChain RAG pipeline.
-
+![simple RAG](simple_RAG.png)
 ## Project files
 
 - `frontend/index.html`, `frontend/styles.css`, `frontend/app.js`: browser interface and API client.
